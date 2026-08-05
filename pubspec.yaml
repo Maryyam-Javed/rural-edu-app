@@ -1,0 +1,29 @@
+name: rural_edu_app
+description: "Offline-first rural education app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.9
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^5.0.2
+  flutter_markdown: ^0.6.23
+  uuid: ^4.6.0
+  http: ^1.6.0
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
